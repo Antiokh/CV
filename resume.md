@@ -41,7 +41,7 @@ Solutions Architect and former Head of IT with 18+ years of experience progressi
 ### Earlier career
 
 - **2022:** Implementation Curator / Product Manager — New Business Environment (ERP/CRM Implementation & Business Automation). Improved ERP/CRM implementation processes and adoption.
-- **2019–2020:** Deputy Head of IT — Moscow Social Development Agency (Nonprofit Founded by Moscow's Department of Social Protection). Established IT operations, support workflows, infrastructure, and documentation for a new organization.
+- **2019–2020:** Deputy Head of IT — Moscow Social Development Agency (Moscow Social Protection–Founded Nonprofit). Established IT operations, support workflows, infrastructure, and documentation for a new organization.
 - **2013–2015:** Lead Developer / Systems Architect — Settlement and Savings Bank (Russian Banking Institution). Built internal document management and 1C/XML integrations; coordinated development across systems.
 - **Earlier roles:** Software development and progressive technical responsibility; full chronology on [LinkedIn](https://www.linkedin.com/in/nazarovanton/).
 
