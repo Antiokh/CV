@@ -52,11 +52,15 @@ Solutions Architect and former Head of IT with 18+ years of experience progressi
 
 **Client and business systems**
 - **AIS MosRazvitie** — Modernized a government-scale IBM Domino platform for 100+ cultural institutions, accelerating reporting from 5 hours to 1.5 seconds–1.5 minutes. Owned architecture, hardware infrastructure, data models, security, GIS, integrations and rollout, including training hundreds of users.
-- **Exit Lead** — Inspection operations automation: n8n, AI workflows, REST APIs, geocoding, Glide, Supabase, WeWeb.
+- **Exit Lead** — Multi-role inspection ERP with field operations, client portal, automated PDF reporting and migration of ~70,000 historical documents; Supabase, Glide, WeWeb, n8n.
 - **PromptlessPress** — AI visual-content generation platform: WeWeb, Supabase, Edge Functions, fal.ai.
 - **Andronyevskaya ERP** — Property maintenance and field-service ERP: Telegram Mini App, WeWeb, Supabase, PostgreSQL, role-based access.
 - **Dobri Visarun** — Visa-run booking and customer operations: Telegram, PWA, Glide, Make.com, automation and notifications.
-- **MetaFox Strengths Explorer** — Psychometric assessment and feedback platform: Xano, scoring logic, reporting, peer feedback.
+- **MetaFox Strengths Explorer** — End-to-end assessment platform with 64-question scoring, normalization, peer feedback, strengths classification and automated PDF reports; WeWeb, Xano.
+- **Educate Online** — Multilingual corporate assessment and analytics platform with external computation and visual reporting; Bubble, Bing Translate API. Delivered in ~3 weeks.
+- **Vencer Autismo** — Longitudinal assessment platform with weighted scoring, normalization, progress analytics and personalized recommendations; WeWeb, Supabase, PostgreSQL.
+- **French Plumbers ERP** — Internal operations and document-management system for a trade-services business; WeWeb, Supabase, Figma-to-product delivery.
+- **QR Cloud** — Mobile-first B2B digital business cards and company directory with editable profiles, public pages, QR codes and contact sharing; Bubble.
 
 **Independent engineering**
 - **RSLive** — Multilingual content platform and PWA: Astro, Starlight, MDX, Supabase, Sanity, Cloudflare Pages.
