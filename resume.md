@@ -43,6 +43,7 @@ Solutions Architect and former Head of IT with 18+ years of experience progressi
 - **2022:** Implementation Curator / Product Manager — New Business Environment (ERP/CRM Implementation & Business Automation). Improved ERP/CRM implementation processes and adoption.
 - **2019–2020:** Deputy Head of IT — Moscow Social Development Agency (Moscow Social Protection–Founded Nonprofit). Established IT operations, support workflows, infrastructure, and documentation for a new organization.
 - **2013–2015:** Lead Developer / Systems Architect — Settlement and Savings Bank / BRIS (Moscow Commercial Bank · 2 Branches, Extensive ATM Network). Built internal document management and 1C/XML integrations; coordinated development across systems.
+- **2008–2009:** Airport Management Company Limited — Domodedovo Airport Group (15,000+ Employees). Early-career role; details on [LinkedIn](https://www.linkedin.com/in/nazarovanton/).
 - **Earlier roles:** Software development and progressive technical responsibility; full chronology on [LinkedIn](https://www.linkedin.com/in/nazarovanton/).
 
 ## Selected projects
