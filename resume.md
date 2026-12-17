@@ -1,129 +1,59 @@
 # Anton Nazarov
 
-**Technology & Transformation Leader | Systems Architect**
+**Solutions Architect | Business Systems & Automation | Former Head of IT**
 
 Belgrade, Serbia · [LinkedIn](https://www.linkedin.com/in/nazarovanton/) · [GitHub](https://github.com/Antiokh)
 
 ## Profile
 
-Builds and restructures complex systems at the intersection of engineering, business, and operations, turning weak or disliked tools into trusted systems people actually use.
+Solutions Architect and former Head of IT with 18+ years of experience progressing from software engineering to enterprise IT leadership. Turns business ideas and manual operations into integrated systems, combining solution design, hands-on development, automation, and delivery ownership. Experience across government-scale platforms, enterprise operations, and custom client software.
 
-## Experience
+## Core competencies
 
-### Founder / CTO / Systems Architect — NeedleBit
+**Architecture & delivery:** business process analysis, solution architecture, technical leadership, implementation, integrations, ERP/CRM  
+**Engineering & data:** JavaScript, TypeScript, Node.js, Python, PostgreSQL, SQL, REST APIs, Supabase, Edge Functions  
+**Automation & platforms:** n8n, Make.com, WeWeb, Glide, Xano, Docker, Cloudflare  
+**Enterprise IT:** IT operations, infrastructure, service management, stakeholder coordination
 
-2022-11 – Present
+## Professional experience
 
-- Reduced service time from hours to minutes through automation.
-- Helped redesign customer intake and operations for a service business, contributing to approximately 10x organic revenue growth over three months.
-- Built PWA products that removed dependency on App Stores.
-- Improved PostgreSQL function versioning and auditable SQL workflows.
+### Founder / Solutions Architect — NeedleBit (Independent Software Consultancy)
+*Nov 2022 – Present*
 
-### Implementation Curator / Product Manager — New Business Environment
-
-2022-08 – 2022-11
-
-- Analyzed why adoption stalled after ERP/CRM delivery in a commercial automation environment.
-- Improved the project delivery model.
-- Clarified responsibility gaps that weakened decision-making and implementation control.
-- Increased system adoption and manager engagement.
-
-### Head of IT — ZIL Cultural Center
-
-2020-03 – 2022-06
-
-- Migrated 100+ employees to remote work during COVID.
-- Led a direct team of 5 IT staff and 2 installation engineers, with defined service responsibilities and specialist ownership.
-- Launched HelpDesk plus seven support services based on GLPI with automated asset inventory.
-- Rebuilt service discipline and request transparency through structured HelpDesk governance.
-
-### Deputy Head of IT — Moscow Social Development Agency
-
-2019-09 – 2020-03
-
-- Launched full IT operations for a new organization including infrastructure, support, and documentation.
-- Implemented HelpDesk and internal service workflows.
-- Established a practical operating structure for support, licensing, hardware movement, and security.
+- Translate clients' business ideas and manual workflows into architecture, applications, integrations, and production automation; own delivery from discovery to implementation.
+- Reduced customer-service processing from hours to minutes through operational automation.
+- Redesigned intake and operations for a service business, contributing to approximately 10× organic revenue growth over three months.
+- Delivered PWAs, database-backed applications, API integrations, and auditable PostgreSQL workflows.
 
 ### IT Architect / Senior Manager — Directorate of Cultural Centers of Moscow
+*Jan 2017 – May 2023 · Concurrent institutional appointment*
 
-2017-01 – 2023-05
+- Led architecture, product logic, reporting, data exchange, and operational governance for AIS MosRazvitie, serving approximately 100 cultural institutions and libraries.
+- Reworked a poorly adopted legacy reporting platform into a trusted operational source of truth for institutional reporting and CRM workflows.
+- Automated structured data collection and improved search, exports, access logic, and feedback workflows across the network.
 
-*Long-running concurrent appointment across the institutional network.*
+### Head of IT — ZIL Cultural Center
+*Mar 2020 – Jun 2022*
 
-- Turned AIS MosRazvitie from a broadly disliked legacy reporting system into a fast, trusted operational core and source of truth for CRM and reporting workflows across 100+ Moscow cultural institutions and libraries.
-- Built and evolved a scalable industry-level information system for cultural institutions.
-- Automated structured data collection across about 100 library and cultural institutions.
-- Reshaped a legacy portal into a more practical operational source of truth for departments and institutions.
-- Implemented edit-locking, conditional visibility, live session-based settings, filtered exports, full-text search, and a feedback section in one institutional platform.
+- Led five IT specialists and two installation engineers; migrated more than 100 employees to remote work during COVID.
+- Introduced GLPI-based HelpDesk, seven support services, automated asset inventory, and transparent service processes.
 
-### Lead Developer / Systems Architect — Settlement and Savings Bank
+### Earlier career
 
-2013-01 – 2015-09
-
-- Mapped document-routing paths with bank leadership and turned them into automation requirements.
-- Coordinated 1C and Lotus developers around one delivery track.
-- Designed and built an internal document management system from scratch.
-- Implemented XML-based integration with 1C and related internal data flows.
+- **2022:** Implementation Curator / Product Manager — New Business Environment. Improved ERP/CRM implementation processes and adoption.
+- **2019–2020:** Deputy Head of IT — Moscow Social Development Agency. Established IT operations, support workflows, infrastructure, and documentation for a new organization.
+- **2013–2015:** Lead Developer / Systems Architect — Settlement and Savings Bank. Built internal document management and 1C/XML integrations; coordinated development across systems.
+- **Earlier roles:** Software development and progressive technical responsibility; full chronology on [LinkedIn](https://www.linkedin.com/in/nazarovanton/).
 
 ## Selected projects
 
-### PromptlessPress
+- **Exit Lead** — Inspection company automation with n8n, AI, APIs, geocoding, Glide, Supabase, WeWeb.
+- **PromptlessPress** — AI-powered visual content platform with WeWeb, Supabase, Edge Functions, fal.ai.
+- **Andronyevskaya ERP** — Property maintenance ERP with Telegram Mini App, self-hosted backend and role-based workflows.
+- **Dobri Visarun** — Visa-run booking and operations automation with Telegram Mini App, PWA and notifications.
+- **MetaFox Strengths Explorer** — Psychometric assessment platform with Xano, scoring, reports and peer feedback.
 
-AI-assisted visual content platform.
+## Education & languages
 
-- Formalized a reproducible AI generation workflow instead of a simple prompt shell.
-- Created a clearer engineering operating model around prompts, debug flows, Edge Functions, and SQL discipline.
-
-### Exit Lead
-
-Inspection and reporting platform.
-
-- Migrated approximately 70,000 historical documents from Google Drive into Supabase.
-- Connected field operations, client portal workflows, and automated report delivery in one system.
-
-### Andronyevskaya ERP
-
-Self-hosted ERP for property technical support.
-
-- Reduced onboarding friction through Telegram Mini App login.
-- Combined field tasks, asset logic, and role-based administration in a self-hosted operational ERP.
-
-### AIS MosRazvitie
-
-Government-scale information system.
-
-- Turned a broadly disliked legacy reporting system into a fast, trusted operational core and source of truth for CRM and reporting workflows across 100+ Moscow cultural institutions and libraries.
-- Owned product logic, architecture, reporting workflows, questionnaires, data exchange, service operations, and governance rules for a city-scale institutional system.
-
-### Dobri Visarun
-
-Service-business automation PWA.
-
-- Drastically reduced client handling time.
-- Supported approximately 10x organic revenue growth through customer-flow and operational redesign.
-
-### MetaFox Strengths Explorer
-
-Assessment and coaching platform.
-
-- Turned an evolving assessment model into a usable product with scoring, reporting, and peer-feedback flows.
-
-## Skills
-
-**Architecture & delivery:** system architecture, solutions architecture, technical strategy, implementation management  
-**Backend & data:** Supabase, PostgreSQL, SQL, REST APIs, RLS, Supabase Edge Functions  
-**Software engineering:** JavaScript, TypeScript, Python, Node.js, Docker, Git  
-**Platforms & automation:** WeWeb, n8n, Make.com, Cloudflare  
-**Enterprise IT:** Linux, NGINX, Active Directory, IBM Domino / Lotus Notes, GLPI  
-
-## Education
-
-- College in Accounting and Finance — ГБОУ СПО Коммерческо-банковский колледж № 6 (2008)
-- Bachelor in Management — National Institute of Business, Moscow (2019)
-
-## Languages
-
-- Russian: Native
-- English: Fluent
-- Serbian: Fluent
+**Bachelor in Management** — National Institute of Business, Moscow (2019) · **College in Accounting and Finance** (2008)  
+**Languages:** Russian (native), English (fluent), Serbian (fluent)
