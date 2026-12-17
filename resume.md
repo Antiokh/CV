@@ -51,6 +51,7 @@ Solutions Architect and former Head of IT with 18+ years of experience progressi
 ## Selected projects
 
 **Client and business systems**
+- **AIS MosRazvitie** — Modernized a government-scale IBM Domino platform for 100+ cultural institutions, accelerating reporting from 5 hours to 1.5 seconds–1.5 minutes. Owned architecture, hardware infrastructure, data models, security, GIS, integrations and rollout, including training hundreds of users.
 - **Exit Lead** — Inspection operations automation: n8n, AI workflows, REST APIs, geocoding, Glide, Supabase, WeWeb.
 - **PromptlessPress** — AI visual-content generation platform: WeWeb, Supabase, Edge Functions, fal.ai.
 - **Andronyevskaya ERP** — Property maintenance and field-service ERP: Telegram Mini App, WeWeb, Supabase, PostgreSQL, role-based access.
