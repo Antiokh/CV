@@ -17,10 +17,10 @@ Solutions Architect and former Head of IT with 18+ years of experience progressi
 
 ## Professional experience
 
-### Founder / Solutions Architect — NeedleBit (Independent Software Consultancy)
+### Founder / Solutions Architect — NeedleBit (Business Systems Consultancy)
 *Nov 2022 – Present*
 
-- Translate clients' business ideas and manual workflows into architecture, applications, integrations, and production automation; own delivery from discovery to implementation.
+- Lead discovery, solution architecture, hands-on engineering, API integrations, workflow automation, system takeover, and technical delivery for custom business applications.
 - Reduced customer-service processing from hours to minutes through operational automation.
 - Redesigned intake and operations for a service business, contributing to approximately 10× organic revenue growth over three months.
 - Delivered PWAs, database-backed applications, API integrations, and auditable PostgreSQL workflows.
@@ -47,11 +47,17 @@ Solutions Architect and former Head of IT with 18+ years of experience progressi
 
 ## Selected projects
 
-- **Exit Lead** — Inspection company automation with n8n, AI, APIs, geocoding, Glide, Supabase, WeWeb.
-- **PromptlessPress** — AI-powered visual content platform with WeWeb, Supabase, Edge Functions, fal.ai.
-- **Andronyevskaya ERP** — Property maintenance ERP with Telegram Mini App, self-hosted backend and role-based workflows.
-- **Dobri Visarun** — Visa-run booking and operations automation with Telegram Mini App, PWA and notifications.
-- **MetaFox Strengths Explorer** — Psychometric assessment platform with Xano, scoring, reports and peer feedback.
+**Client and business systems**
+- **Exit Lead** — Inspection operations automation: n8n, AI workflows, REST APIs, geocoding, Glide, Supabase, WeWeb.
+- **PromptlessPress** — AI visual-content generation platform: WeWeb, Supabase, Edge Functions, fal.ai.
+- **Andronyevskaya ERP** — Property maintenance and field-service ERP: Telegram Mini App, WeWeb, Supabase, PostgreSQL, role-based access.
+- **Dobri Visarun** — Visa-run booking and customer operations: Telegram, PWA, Glide, Make.com, automation and notifications.
+- **MetaFox Strengths Explorer** — Psychometric assessment and feedback platform: Xano, scoring logic, reporting, peer feedback.
+
+**Independent engineering**
+- **RSLive** — Multilingual content platform and PWA: Astro, Starlight, MDX, Supabase, Sanity, Cloudflare Pages.
+- **Markdown Drive** — Browser-based document rendering and export: Markdown/AST, Google Drive API, PDF, DOCX, JavaScript.
+- **Supabase Project Starter** — Reusable backend architecture: PostgreSQL, SQL versioning, Edge Functions, GitHub integration, self-hosting patterns.
 
 ## Education & languages
 
