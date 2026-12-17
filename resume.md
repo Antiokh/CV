@@ -60,14 +60,14 @@ Solutions Architect and former Head of IT with 18+ years of experience progressi
 **Independent engineering**
 - **RSLive** — Multilingual content platform and PWA: Astro, Starlight, MDX, Supabase, Sanity, Cloudflare Pages.
 - **Markdown Drive** — Browser-based document rendering and export: Markdown/AST, Google Drive API, PDF, DOCX, JavaScript.
-- **BlotterFly (in development)** — Windows desktop host for web workspaces: .NET 10, WebView2, Windows desktop integration, plugin architecture.
+- **BlotterFly** — Windows desktop host for web workspaces: .NET 10, WebView2, Windows desktop integration, plugin architecture.
 - **tgs.py** — Telegram automation, data export and desktop tooling: Python, Telethon, SQLite, PySide6, Cryptography, PyInstaller.
 - **Serbian KPO / Finance Automation** — Invoice and bank-document processing: Python, SQLite, IMAP/SMTP, XML, DOCX/PDF, PySide6.
 
 - **Genealogy Engine** — Genealogy knowledge platform: Astro, Starlight, MDX, graph algorithms, Vue Flow, ELK, MapLibre.
-- **Warehouse ERP (in development)** — Spatial warehouse inventory: React, TypeScript, Supabase, PostgreSQL, MapLibre, ZXing, Telegram Mini Apps.
-- **BPortal (prototype)** — Business process visualization and change intake: Astro, React Flow, ELK.js, OAuth PKCE, Cloudflare Pages Functions.
-- **Dance CRM (in development)** — Class bookings, attendance and subscriptions: Telegram Mini Apps, React, TypeScript, Supabase, PostgreSQL.
+- **Warehouse ERP** — Spatial warehouse inventory: React, TypeScript, Supabase, PostgreSQL, MapLibre, ZXing, Telegram Mini Apps.
+- **BPortal** — Business process visualization and change intake: Astro, React Flow, ELK.js, OAuth PKCE, Cloudflare Pages Functions.
+- **Dance CRM** — Class bookings, attendance and subscriptions: Telegram Mini Apps, React, TypeScript, Supabase, PostgreSQL.
 
 ## Education & languages
 
