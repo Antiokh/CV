@@ -32,7 +32,7 @@ Solutions Architect and former Head of IT with 18+ years of experience progressi
 - Reworked a poorly adopted legacy reporting platform into a trusted operational source of truth for institutional reporting and CRM workflows.
 - Automated structured data collection and improved search, exports, access logic, and feedback workflows across the network.
 
-### Head of IT — ZIL Cultural Center (Major Cultural & Events Center · 5 Halls, Library)
+### Head of IT — ZIL Cultural Center (23,000 m² Cultural & Events Complex · 1,000+ Annual Events)
 *Mar 2020 – Jun 2022*
 
 - Led five IT specialists and two installation engineers; migrated more than 100 employees to remote work during COVID.
