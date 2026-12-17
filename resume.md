@@ -25,14 +25,14 @@ Solutions Architect and former Head of IT with 18+ years of experience progressi
 - Redesigned intake and operations for a service business, contributing to approximately 10× organic revenue growth over three months.
 - Delivered PWAs, database-backed applications, API integrations, and auditable PostgreSQL workflows.
 
-### IT Architect / Senior Manager — Directorate of Cultural Centers of Moscow (Municipal Cultural Institutions Network)
+### IT Architect / Senior Manager — Directorate of Cultural Centers of Moscow (Municipal Cultural Oversight Unit · 120+ Institutions)
 *Jan 2017 – May 2023 · Concurrent institutional appointment*
 
-- Led architecture, product logic, reporting, data exchange, and operational governance for AIS MosRazvitie, serving approximately 100 cultural institutions and libraries.
+- Led architecture, product logic, reporting, data exchange, and operational governance for AIS MosRazvitie, serving over 120 cultural institutions and libraries.
 - Reworked a poorly adopted legacy reporting platform into a trusted operational source of truth for institutional reporting and CRM workflows.
 - Automated structured data collection and improved search, exports, access logic, and feedback workflows across the network.
 
-### Head of IT — ZIL Cultural Center (Public Cultural Institution)
+### Head of IT — ZIL Cultural Center (Major Cultural & Events Center · 5 Halls, Library)
 *Mar 2020 – Jun 2022*
 
 - Led five IT specialists and two installation engineers; migrated more than 100 employees to remote work during COVID.
@@ -42,7 +42,7 @@ Solutions Architect and former Head of IT with 18+ years of experience progressi
 
 - **2022:** Implementation Curator / Product Manager — New Business Environment (ERP/CRM Implementation & Business Automation). Improved ERP/CRM implementation processes and adoption.
 - **2019–2020:** Deputy Head of IT — Moscow Social Development Agency (Moscow Social Protection–Founded Nonprofit). Established IT operations, support workflows, infrastructure, and documentation for a new organization.
-- **2013–2015:** Lead Developer / Systems Architect — Settlement and Savings Bank (Russian Banking Institution). Built internal document management and 1C/XML integrations; coordinated development across systems.
+- **2013–2015:** Lead Developer / Systems Architect — Settlement and Savings Bank / BRIS (Moscow Commercial Bank · 2 Branches, Extensive ATM Network). Built internal document management and 1C/XML integrations; coordinated development across systems.
 - **Earlier roles:** Software development and progressive technical responsibility; full chronology on [LinkedIn](https://www.linkedin.com/in/nazarovanton/).
 
 ## Selected projects
