@@ -61,6 +61,11 @@ Solutions Architect and former Head of IT with 18+ years of experience progressi
 - **tgs.py** — Telegram automation, data export and desktop tooling: Python, Telethon, SQLite, PySide6, Cryptography, PyInstaller.
 - **Serbian KPO / Finance Automation** — Invoice and bank-document processing: Python, SQLite, IMAP/SMTP, XML, DOCX/PDF, PySide6.
 
+- **Genealogy Engine** — Genealogy knowledge platform: Astro, Starlight, MDX, graph algorithms, Vue Flow, ELK, MapLibre.
+- **Warehouse ERP (in development)** — Spatial warehouse inventory: React, TypeScript, Supabase, PostgreSQL, MapLibre, ZXing, Telegram Mini Apps.
+- **BPortal (prototype)** — Business process visualization and change intake: Astro, React Flow, ELK.js, OAuth PKCE, Cloudflare Pages Functions.
+- **Dance CRM (in development)** — Class bookings, attendance and subscriptions: Telegram Mini Apps, React, TypeScript, Supabase, PostgreSQL.
+
 ## Education & languages
 
 **Bachelor in Management** — National Institute of Business, Moscow (2019) · **College in Accounting and Finance** (2008)  
