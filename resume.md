@@ -72,6 +72,6 @@ Solutions Architect and former Head of IT with 18+ years of experience progressi
 ## Education & languages
 
 **Bachelor in Management** — National Institute of Business, Moscow (2019)  
-**Professional Retraining in Information Technology for Economics and Government** — Humanities Institute, Moscow (2019)  
+**Professional Retraining in IT Management** — Humanities Institute, Moscow (2019)  
 **College in Accounting and Finance** (2008)  
 **Languages:** Russian (native), English (fluent), Serbian (fluent)
