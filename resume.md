@@ -42,7 +42,7 @@ Solutions Architect and former Head of IT with 18+ years of experience progressi
 
 - **2022:** Implementation Curator / Product Manager — New Business Environment (ERP/CRM Implementation & Business Automation). Improved ERP/CRM implementation processes and adoption.
 - **2019–2020:** Deputy Head of IT — Moscow Social Development Agency (Moscow Social Protection–Founded Nonprofit). Established IT operations, support workflows, infrastructure, and documentation for a new organization.
-- **2013–2015:** Lead Developer / Systems Architect — Settlement and Savings Bank / BRIS (Moscow Commercial Bank · 2 Branches, Extensive ATM Network). Digitized paper-based bank operations by designing and building an internal EDM/ERP system with document workflows and 1C/XML integrations.
+- **2013–2015:** Lead Developer / Systems Architect — Settlement and Savings Bank / BRIS (Moscow Commercial Bank · 2 Branches, Extensive ATM Network). Developed and owned an internal EDM/ERP system that digitized the bank's paper-based operations, including document workflows and 1C/XML integrations.
 - **2008–2009:** Airport Management Company Limited — Domodedovo Airport Group (15,000+ Employees). Early-career role; details on [LinkedIn](https://www.linkedin.com/in/nazarovanton/).
 - **Synergy / BELUGA GROUP** — National Beverage Producer & Distributor (9,000+ Employees); role and dates on [LinkedIn](https://www.linkedin.com/in/nazarovanton/).
 - **IT Group (AyTi)** — Enterprise IT Integrator (2,100 Specialists · 16 Group Companies); role and dates on [LinkedIn](https://www.linkedin.com/in/nazarovanton/).
